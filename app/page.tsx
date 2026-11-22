@@ -44,5 +44,17 @@ export default function Home() {
       </div>
       <figure className="landing-shore"><img src="/portfolio/shore.jpg" alt="Rob standing beside a quiet shore, with a weathered rowing boat in the foreground" width="576" height="576" loading="lazy"/><figcaption>Kespukwitk, Mi'kma'ki. Photo credit: Hilary Perry</figcaption></figure>
     </section>
+    <section className="section landing-faq" id="faq" aria-labelledby="faq-heading">
+      <div className="landing-faq-inner">
+        <p className="eyebrow">A FEW THINGS YOU MIGHT BE WONDERING</p>
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div className="landing-faq-list">
+          <details><summary>What tools and software do you use for UX design?</summary><p>I use Figma and Canva for early drafts (sometimes MS Paint if it will work), Notion to keep track of research and documents, and a combination of Adobe and DaVinci Resolve for visual and A/V production. I've been a Linux user for nearly 20 years, and am familiar with GIMP and other open-source tools as well (Ubuntu Studio is my ride-or-die).</p></details>
+          <details><summary>How do you use AI in your workflow?</summary><p>Sparingly, and where necessary. AI is great for manipulating data, creating a quick prototype, or writing code (for me, someone who can't write code), but you can't outsource taste and usability. I catch Claude and ChatGPT making bad calls all the time. The machine will only ever be as smart as its creator, and that's about as damning a statement as I can make.</p></details>
+          <details><summary>What is your design process?</summary><p>I follow the Double Diamond from discovery to launch. I like collaborating with stakeholders and investors, other designers, and developers to understand both the goals of the process and the technical constraints we must work with. I don't make promises to our stakeholders that our dev team can't keep.</p></details>
+          <details><summary>How do you measure the success of your designs?</summary><p>By asking the day one question: what is our goal? Do we want to boost engagement, increase revenue, or simply explore a two-way door? We can always turn to our analytics and ask Skynet to reveal any patterns we might have missed.</p></details>
+        </div>
+      </div>
+    </section>
   </main>;
 }

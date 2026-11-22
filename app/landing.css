@@ -40,3 +40,16 @@
   .landing-study-stack { gap: 24px; }
 }
 @media (prefers-reduced-motion: reduce) { .landing-study { transition: none; } }
+.landing-faq { scroll-margin-top: 32px; }
+.landing-faq-inner { max-width: 800px; margin-inline: auto; }
+.landing-faq h2 { margin: 16px 0 32px; }
+.landing-faq-list { display: grid; gap: 14px; }
+.landing-faq details { border: 1px solid #cbd8cd; border-radius: 16px; background: #edf2e9; overflow: hidden; }
+.landing-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 24px; cursor: pointer; list-style: none; font-size: 18px; font-weight: 500; line-height: 1.5; }
+.landing-faq summary::-webkit-details-marker { display: none; }
+.landing-faq summary::after { content: '+'; flex-shrink: 0; font-size: 25px; font-weight: 400; }
+.landing-faq details[open] summary::after { content: '−'; }
+.landing-faq summary:hover { background: #e3ecdf; }
+.landing-faq summary:focus-visible { outline: 2px solid #286a56; outline-offset: -5px; border-radius: 12px; }
+.landing-faq details p { margin: 0; padding: 0 24px 24px; color: #52665d; font-size: 16px; line-height: 1.75; }
+@media (max-width: 700px) { .landing-faq summary { padding: 18px; font-size: 17px; } .landing-faq details p { padding: 0 18px 20px; } }
