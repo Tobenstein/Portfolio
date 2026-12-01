@@ -3,6 +3,7 @@ import './landing.css';
 import Image from 'next/image';
 
 const caseStudies = [
+  { name: 'Building Without Words', category: 'Learning experience design · Play systems', title: 'Turning guidance into creative confidence', description: 'A research-informed investigation into culturally inclusive visual instruction, guided play and the development of creative confidence.', image: '/portfolio/building-without-words.svg', alt: 'Original illustration of colourful construction bricks and a gateway in progress', href: '/case-studies/building-without-words' },
   { name: 'Dalhousie University', category: 'Medical education', title: 'Designing Trauma-Informed Medical Education at Scale', description: 'Turning sensitive clinical knowledge into a repeatable system built around consent, clarity and patient agency.', image: '/portfolio/dal-clinical-setup.jpg', alt: 'Clinical teaching setup at Dalhousie University', href: '/case-studies/curriculum-design' },
   { name: 'WCF', category: 'Game design', title: 'Designing for the Rematch', description: 'A mobile wrestling trading card game designed around familiar systems, short-session battles and long-term engagement.', image: '/portfolio/wcf-battle-preview.jpg', alt: 'WCF wrestling card game battle prototype', href: '/case-studies/wcf' },
   { name: 'Tobytube', category: 'Personal project · Film systems', title: 'Feeding Passion with Spite', description: 'A streaming platform that catalogues thousands of films, turning a love of cinema into a world of discovery.', image: '/portfolio/tt-crowells-reimagined.webp', alt: 'Tobytube imagined as an after-dark video shop', href: '/case-studies/tobytube' },
@@ -30,7 +31,7 @@ export default function Home() {
             <h3>{project.name}</h3>
             <h4>{project.title}</h4>
             <p>{project.description}</p>
-            <span className="text-link">Read the case study <span aria-hidden="true">↗</span></span>
+            <span className="text-link">Read the case study</span>
           </div>
           <div className="landing-study-image"><img src={project.image} alt={project.alt} loading="lazy" /></div>
         </a>
