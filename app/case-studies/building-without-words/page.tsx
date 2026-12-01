@@ -319,7 +319,7 @@ export default function BuildingWithoutWords() {
             where practical. A digital version would be retained for
             accessibility purposes.
           </p>
-          <p>The study would focus on three phases:</p>
+          <p className="bww-phases-intro">The study would focus on three phases:</p>
           <div className="bww-three bww-conditions">
             {[
               [

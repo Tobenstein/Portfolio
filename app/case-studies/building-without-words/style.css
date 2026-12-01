@@ -309,3 +309,13 @@
 .bww-case .bww-status {
   display: block;
 }
+.bww-case #evaluation .bww-phases-intro {
+  margin-top: 28px;
+  margin-bottom: 24px;
+}
+.bww-case #evaluation .bww-conditions {
+  margin-bottom: 32px;
+}
+.bww-case #evaluation > .bww-two {
+  margin-top: 32px;
+}
