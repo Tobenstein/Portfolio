@@ -14,7 +14,7 @@ export default function Home() {
     <section className="landing-hero" aria-labelledby="landing-title">
       <Image className="landing-portrait" src="/portfolio/rob-portrait.jpg" alt="Rob Perry" width={432} height={432} quality={100} fetchPriority="high" />
       <h1 id="landing-title">Accessible designs.<br/>Measurable <em>impact</em>.</h1>
-      <p className="landing-introduction">Senior UX Designer and Researcher, Educational Designer, and former Emergency First Responder. Finding facts, turning them into actionable insights, and improving experiences across multiple industries for 10 years (just check out the variety below!).</p>
+      <p className="landing-introduction">AI-fluent Senior UX Designer and Researcher, Educational Designer, and former Emergency First Responder. Finding facts, turning them into actionable insights, and improving experiences across multiple industries for 10 years (just check out the variety below!).</p>
       <a className="button landing-mail" href="mailto:robperryinc@protonmail.com">Talk to Me <MailIcon/></a>
     </section>
     <aside className="portfolio-progress" aria-labelledby="portfolio-progress-heading">
